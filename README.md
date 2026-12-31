@@ -1,6 +1,8 @@
 <div align="center">
 
-personal website: [your kafeshka has been stolen!](https://kafeshka.cc)
+<div align="center"> personal website: </div> 
+
+[your kafeshka has been stolen!](https://kafeshka.cc)
 
 </div>
 
